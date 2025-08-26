@@ -28,6 +28,18 @@ int main(){
         i++;
     }
 
+ // Movimento cavalo em L
+  int cavalol = 1;
+  printf("\nMovimento do Cavalo:\n");
+  while (cavalol --)
+  {
+  for (int c = 0; c < 2; c++)
+  {
+   printf("Baixo\n"); // movimento do cavalo para baixo
+  }
+   printf("Esquerda\n"); // movimento lateral do cavalo
+  }
+      
 
 
 
